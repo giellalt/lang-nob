@@ -766,8 +766,8 @@ LEXICON HOGGE !!≈ * **@CODE@**
            +V+Imp:hogg     # ;
        +V+Ind+Prs:hogger   # ;
   +V+Ind+Prs+Pass:hogges   # ;
-       +V+Ind+Prt:hogd     # ;
- +V+PrfPrc+Use/NG:hogget   # ;
+       +V+Ind+Prt:hogde     # ;
++V+Ind+Prt+Use/NG:hogg     # ;
         +V+PrfPrc:hogd     # ;
         +V+PrsPrc:hoggende # ;
 LEXICON HOLDE !!≈ * **@CODE@**
@@ -783,7 +783,8 @@ LEXICON HUGGE !!≈ * **@CODE@**
            +V+Imp:hugg     # ;
        +V+Ind+Prs:hugger   # ;
   +V+Ind+Prs+Pass:hugges   # ;
-       +V+Ind+Prt:hugd     # ;
+       +V+Ind+Prt:hugde     # ;
++V+Ind+Prt+Use/NG:hugg     # ;
         +V+PrfPrc:hugd     # ;
  +V+PrfPrc+Use/NG:hugget   # ;
         +V+PrsPrc:huggende # ;
@@ -915,6 +916,14 @@ LEXICON LYDE !!≈ * **@CODE@**
       +V+Ind+Prt:lød     # ;
        +V+PrfPrc:lydt    # ;
        +V+PrsPrc:lydende # ;
+LEXICON LØPE !!≈ * **@CODE@**
+          +V+Inf:løpe    # ;
+          +V+Imp:løp     # ;
+      +V+Ind+Prs:løper   # ;
+ +V+Ind+Prs+Pass:løpes   # ;
+      +V+Ind+Prt:løp     # ;
+       +V+PrfPrc:løpt    # ;
+       +V+PrsPrc:løpende # ;
 LEXICON MÅTTE !!≈ * **@CODE@**
      +V+Inf:måtte # ;
  +V+Ind+Prs:må    # ;
@@ -1050,11 +1059,14 @@ LEXICON RIDE !!≈ * **@CODE@**
          +V+PrsPrc:ridende # ;
 LEXICON LIDE !!≈ * **@CODE@**
           +V+Inf:lide    # ;
-          +V+Imp:lid     # ;
+   +V+Imp+Use/NG:lid     # ;
+          +V+Imp:li      # ;
       +V+Ind+Prs:lider   # ;
- +V+Ind+Prs+Pass:rides   # ; ! Fiks meg
-      +V+Ind+Prt:red     # ; ! FIks meg
+ +V+Ind+Prs+Pass:lides   # ; ! Fiks meg
++V+Ind+Prt+Use/NG:led     # ; ! FIks meg
+      +V+Ind+Prt:lei     # ; ! FIks meg
        +V+PrfPrc:lidd    # ;
++V+PrfPrc+Use/NG:lidt    # ;
        +V+PrsPrc:lidende # ;
 LEXICON KVEDE !!≈ * **@CODE@**
           +V+Inf:kvede    # ;
