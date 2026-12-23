@@ -13,12 +13,12 @@
 ! giellatekno@uit.no or feedback@divvun.no
 
 ! ========================================================================== !
-!! # Norwegian Bokmål morphological analyser                      
+!! # Norwegian Bokmål morphological analyser
 ! ========================================================================== !
 !! this documents the symbols and intro lexicon of **Norwegian Bokmål**.
- 
 
-Multichar_Symbols !!≈ **@CODE@** 
+
+Multichar_Symbols !!≈ **@CODE@**
 
 !! Here we declare the **tags** and all other multicharacter symbols.
 
@@ -31,17 +31,31 @@ Multichar_Symbols !!≈ **@CODE@**
 
 !! ### Part of speech
 
- +N +A +Adv +V        !!≈ - **@CODE@** = Open parts of speech
- +CS +CC +Interj +Pcle +Pr +IM    !!≈ - **@CODE@** = Closed POS (IM = **å**)
- +Pers +Dem +Interr +Refl +Recipr +Rel +Qnt !!≈ - **@CODE@** 
- 
- !! ### Subtags
- 
++N      !!≈ - **@CODE@** = noun
++A      !!≈ - **@CODE@** = adjective
++Adv      !!≈ - **@CODE@** = adverb
++V        !!≈ - **@CODE@** = Open parts of speech
++CS      !!≈ - **@CODE@** = subjunction
++CC      !!≈ - **@CODE@** = conjunction
++Interj      !!≈ - **@CODE@** = interjection
++Pcle      !!≈ - **@CODE@** = particle
++Pr      !!≈ - **@CODE@** = preposition
++IM  !!≈ - **@CODE@** = infinitive marker (IM = **å**)
++Pers      !!≈ - **@CODE@** = personal
++Dem      !!≈ - **@CODE@** =       demonstrative
++Interr      !!≈ - **@CODE@** = interrogative
++Refl      !!≈ - **@CODE@** = reflexive
++Recipr      !!≈ - **@CODE@** = reciprocal
++Rel      !!≈ - **@CODE@** = relative
++Qnt !!≈ - **@CODE@** = question
+
+ ! ### Subtags
+
  +ING                               !!≈ * **@CODE@** = ing-derivation
- +Indef +Def +Poss +Indcl           !!≈ * **@CODE@** = 
- +Sg +Pl                            !!≈ * **@CODE@** = 
- +Sg1 +Sg2 +Sg3 +Pl1 +Pl2 +Pl3      !!≈ * **@CODE@** = 
- +Pron +Nom +Acc +Dat +Det          !!≈ * **@CODE@** = 
+ +Indef +Def +Poss +Indcl           !!≈ * **@CODE@** =
+ +Sg +Pl                            !!≈ * **@CODE@** =
+ +Sg1 +Sg2 +Sg3 +Pl1 +Pl2 +Pl3      !!≈ * **@CODE@** =
+ +Pron +Nom +Acc +Dat +Det          !!≈ * **@CODE@** =
  +Msc +Fem +Neu +MF                 !!≈ * **@CODE@** = Gender. MF = Masc or Fem (used for adjs, not nouns)
  +Pos +Comp +Superl                 !!≈ * **@CODE@** = For adjectives
  +Clt                               !!≈ * **@CODE@** = the so-called "genitive s"
@@ -58,15 +72,15 @@ Multichar_Symbols !!≈ **@CODE@**
 
  +CLB +PUNCT +HYPH +LEFT +RIGHT +MIDDLE    !!≈ * **@CODE@**
  +CLBfinal       !!≈ * **@CODE@**  Sentence final abbreviated expression ending in full stop, so that the full stop is ambiguous
- +Cmp       !!≈ * **@CODE@** 
+ +Cmp       !!≈ * **@CODE@**
  +Cmp/e     !!≈ * **@CODE@** declaring both awaiting cleanup
- +Cmp/s     !!≈ * **@CODE@** 
+ +Cmp/s     !!≈ * **@CODE@**
  +Cmp/null  !!≈ * **@CODE@** declaring both awaiting cleanup
  +Symbol    !!≈ * **@CODE@** = independent symbols in the text stream, like £, €, ©
  +Ex/V   !!≈ * **@CODE@** for derivation
- +Ord    !!≈ * **@CODE@** 
- +Prdt   !!≈ * **@CODE@** 
- +Qst    !!≈ * **@CODE@** 
+ +Ord    !!≈ * **@CODE@**
+ +Prdt   !!≈ * **@CODE@**
+ +Qst    !!≈ * **@CODE@**
 
 
 
@@ -105,17 +119,17 @@ Multichar_Symbols !!≈ **@CODE@**
 !! ### Normativity and other usage tags
 
 +Err/Orth           !!≈ * **@CODE@**    For speller use
-+Err/Hyph          !!≈ * **@CODE@** 
-+Err/Lex          !!≈ * **@CODE@** 
-+Err/SpaceCmp       !!≈ * **@CODE@** 
-+Err/MissingSpace   !!≈ * **@CODE@** 
-+Use/NG            !!≈ * **@CODE@** 
++Err/Hyph          !!≈ * **@CODE@**
++Err/Lex          !!≈ * **@CODE@**
++Err/SpaceCmp       !!≈ * **@CODE@**
++Err/MissingSpace   !!≈ * **@CODE@**
++Use/NG            !!≈ * **@CODE@**
 +Use/-Spell         !!≈ * **@CODE@**
 +Use/-TTS–         !!≈ * **@CODE@**
 +Use/-TTS-         !!≈ * **@CODE@**
-+Use/-PLX         !!≈ * **@CODE@** 
-+Use/SpellNoSugg   !!≈ * **@CODE@** 
-+Use/MT          !!≈ * **@CODE@** 
++Use/-PLX         !!≈ * **@CODE@**
++Use/SpellNoSugg   !!≈ * **@CODE@**
++Use/MT          !!≈ * **@CODE@**
 +Use/NG           !!≈ * **@CODE@** not-generate, for ped generation isme-ped.fst and MT
 +Use/PMatch       !!≈ * **@CODE@** means that the following is only used in the analyser feeding the disambiguator
  +Use/-PMatch      !!≈ * **@CODE@** Do not include in fst's made for hfst-pmatch
@@ -124,37 +138,37 @@ Multichar_Symbols !!≈ **@CODE@**
  +Use/TTS          !!≈ * **@CODE@** – **only** retained in the HFST Text-To-Speech disambiguation tokeniser
  +Use/-TTS         !!≈ * **@CODE@** – **never** retained in the HFST Text-To-Speech disambiguation tokeniser
  +MWESplit         !!≈ * **@CODE@** Split point for MWE
- +Span    !!≈ * **@CODE@** - used for numerical expressions denoting spans or intervals, like 5-10, 2012-2015, etc  
+ +Span    !!≈ * **@CODE@** - used for numerical expressions denoting spans or intervals, like 5-10, 2012-2015, etc
  +Gen
  +Ill
 
 
 !! ## Other tags
-+ABBR   !!≈ * **@CODE@** 
-+ACR    !!≈ * **@CODE@** 
-+Arab   !!≈ * **@CODE@** 
-+Attr   !!≈ * **@CODE@** 
-+Coll   !!≈ * **@CODE@** 
-+Dyn    !!≈ * **@CODE@** 
-+MWE    !!≈ * **@CODE@** 
-+Num    !!≈ * **@CODE@** 
-+Rom    !!≈ * **@CODE@** 
++ABBR   !!≈ * **@CODE@**
++ACR    !!≈ * **@CODE@**
++Arab   !!≈ * **@CODE@**
++Attr   !!≈ * **@CODE@**
++Coll   !!≈ * **@CODE@**
++Dyn    !!≈ * **@CODE@**
++MWE    !!≈ * **@CODE@**
++Num    !!≈ * **@CODE@**
++Rom    !!≈ * **@CODE@**
 
 
 !! ## Paradigm generation
 
-+v1       !!≈ * **@CODE@** 
-+v2       !!≈ * **@CODE@** 
-+v3       !!≈ * **@CODE@** 
-+v4       !!≈ * **@CODE@** 
++v1       !!≈ * **@CODE@**
++v2       !!≈ * **@CODE@**
++v3       !!≈ * **@CODE@**
++v4       !!≈ * **@CODE@**
 
 
 !! ###  Tags for abbreviation handling
 
-+Gram/IAbbr          !!≈ * **@CODE@** 
-+Gram/TAbbr          !!≈ * **@CODE@** 
-+Gram/TNumAbbr     !!≈ * **@CODE@** 
-+Gram/NumNoAbbr    !!≈ * **@CODE@** 
++Gram/IAbbr          !!≈ * **@CODE@**
++Gram/TAbbr          !!≈ * **@CODE@**
++Gram/TNumAbbr     !!≈ * **@CODE@**
++Gram/NumNoAbbr    !!≈ * **@CODE@**
 
 !! ###  Semantic tags
 ! +Sem/Amount +Sem/Curr +Sem/Domain_Hum +Sem/Edu_Hum +Sem/Food-med +Sem/Lang +Sem/Part
@@ -162,60 +176,60 @@ Multichar_Symbols !!≈ **@CODE@**
 
 !! ### Semtags
 
-!+Sem/Amount       
-+Sem/Amount            !!≈ * **@CODE@** 
-+Sem/Ani            !!≈ * **@CODE@** 
-+Sem/Atr            !!≈ * **@CODE@** 
-+Sem/Build            !!≈ * **@CODE@** 
-+Sem/Build-room         !!≈ * **@CODE@** 
-+Sem/Cat            !!≈ * **@CODE@** 
-+Sem/Curr            !!≈ * **@CODE@** 
-+Sem/Date            !!≈ * **@CODE@** 
-+Sem/Domain            !!≈ * **@CODE@** 
-+Sem/Domain_Hum         !!≈ * **@CODE@** 
-+Sem/Dummytag         !!≈ * **@CODE@** 
-+Sem/Edu         !!≈ * **@CODE@** 
-+Sem/Edu_Hum         !!≈ * **@CODE@** 
-+Sem/Event            !!≈ * **@CODE@** 
-+Sem/Fem            !!≈ * **@CODE@** 
-+Sem/Food-med         !!≈ * **@CODE@** 
-+Sem/Group_Hum         !!≈ * **@CODE@** 
-+Sem/Hum            !!≈ * **@CODE@** 
-+Sem/ID               !!≈ * **@CODE@** 
-+Sem/Lang            !!≈ * **@CODE@** 
-+Sem/Mal            !!≈ * **@CODE@** 
-+Sem/Mat            !!≈ * **@CODE@** 
-+Sem/Measr            !!≈ * **@CODE@** 
-+Sem/Money            !!≈ * **@CODE@** 
-+Sem/Obj              !!≈ * **@CODE@** 
-+Sem/Obj-el            !!≈ * **@CODE@** 
-+Sem/Obj-ling         !!≈ * **@CODE@** 
-+Sem/Org            !!≈ * **@CODE@** 
-+Sem/Org_Prod-audio   !!≈ * **@CODE@** 
-+Sem/Org_Prod-vis     !!≈ * **@CODE@** 
-+Sem/Part            !!≈ * **@CODE@** 
-+Sem/Plc            !!≈ * **@CODE@** 
-+Sem/Prod-vis         !!≈ * **@CODE@** 
-+Sem/Route            !!≈ * **@CODE@** 
-+Sem/Rule            !!≈ * **@CODE@** 
-+Sem/Sign            !!≈ * **@CODE@** 
-+Sem/State            !!≈ * **@CODE@** 
-+Sem/State-sick         !!≈ * **@CODE@** 
-+Sem/Substnc         !!≈ * **@CODE@** 
-+Sem/Sur               !!≈ * **@CODE@** 
-+Sem/Time            !!≈ * **@CODE@** 
-+Sem/Time-clock         !!≈ * **@CODE@** 
-+Sem/Tool-it         !!≈ * **@CODE@** 
-+Sem/Txt            !!≈ * **@CODE@** 
-+Sem/Veh            !!≈ * **@CODE@** 
-+Sem/Year            !!≈ * **@CODE@** 
+!+Sem/Amount
++Sem/Amount            !!≈ * **@CODE@**
++Sem/Ani            !!≈ * **@CODE@**
++Sem/Atr            !!≈ * **@CODE@**
++Sem/Build            !!≈ * **@CODE@**
++Sem/Build-room         !!≈ * **@CODE@**
++Sem/Cat            !!≈ * **@CODE@**
++Sem/Curr            !!≈ * **@CODE@**
++Sem/Date            !!≈ * **@CODE@**
++Sem/Domain            !!≈ * **@CODE@**
++Sem/Domain_Hum         !!≈ * **@CODE@**
++Sem/Dummytag         !!≈ * **@CODE@**
++Sem/Edu         !!≈ * **@CODE@**
++Sem/Edu_Hum         !!≈ * **@CODE@**
++Sem/Event            !!≈ * **@CODE@**
++Sem/Fem            !!≈ * **@CODE@**
++Sem/Food-med         !!≈ * **@CODE@**
++Sem/Group_Hum         !!≈ * **@CODE@**
++Sem/Hum            !!≈ * **@CODE@**
++Sem/ID               !!≈ * **@CODE@**
++Sem/Lang            !!≈ * **@CODE@**
++Sem/Mal            !!≈ * **@CODE@**
++Sem/Mat            !!≈ * **@CODE@**
++Sem/Measr            !!≈ * **@CODE@**
++Sem/Money            !!≈ * **@CODE@**
++Sem/Obj              !!≈ * **@CODE@**
++Sem/Obj-el            !!≈ * **@CODE@**
++Sem/Obj-ling         !!≈ * **@CODE@**
++Sem/Org            !!≈ * **@CODE@**
++Sem/Org_Prod-audio   !!≈ * **@CODE@**
++Sem/Org_Prod-vis     !!≈ * **@CODE@**
++Sem/Part            !!≈ * **@CODE@**
++Sem/Plc            !!≈ * **@CODE@**
++Sem/Prod-vis         !!≈ * **@CODE@**
++Sem/Route            !!≈ * **@CODE@**
++Sem/Rule            !!≈ * **@CODE@**
++Sem/Sign            !!≈ * **@CODE@**
++Sem/State            !!≈ * **@CODE@**
++Sem/State-sick         !!≈ * **@CODE@**
++Sem/Substnc         !!≈ * **@CODE@**
++Sem/Sur               !!≈ * **@CODE@**
++Sem/Time            !!≈ * **@CODE@**
++Sem/Time-clock         !!≈ * **@CODE@**
++Sem/Tool-it         !!≈ * **@CODE@**
++Sem/Txt            !!≈ * **@CODE@**
++Sem/Veh            !!≈ * **@CODE@**
++Sem/Year            !!≈ * **@CODE@**
 
 
 
 !! ## Preprocessing
 
-+Use/PMatch   !!≈ * **@CODE@** 
-+Use/-PMatch  !!≈ * **@CODE@** 
++Use/PMatch   !!≈ * **@CODE@**
++Use/-PMatch  !!≈ * **@CODE@**
 
         !! ## Symbols that need to be escaped on the lower side (towards twolc):
  »7     !!≈ * **@CODE@**:  Literal »
@@ -229,7 +243,7 @@ Multichar_Symbols !!≈ **@CODE@**
 
 !! ## Compounding
 
-+Cmp/Hyph !!≈ * @CODE@ - 
++Cmp/Hyph !!≈ * @CODE@ -
 
 
 !! ## Language codes
@@ -252,10 +266,10 @@ Multichar_Symbols !!≈ **@CODE@**
 
 !! ### Flags for ErrOrth
 
-@C.ErrOrth@     !!≈ * @CODE@ - 
-@D.ErrOrth.ON@  !!≈ * @CODE@ - 
-@P.ErrOrth.ON@  !!≈ * @CODE@ - 
-@R.ErrOrth.ON@  !!≈ * @CODE@ - 
+@C.ErrOrth@     !!≈ * @CODE@ -
+@D.ErrOrth.ON@  !!≈ * @CODE@ -
+@P.ErrOrth.ON@  !!≈ * @CODE@ -
+@R.ErrOrth.ON@  !!≈ * @CODE@ -
 
 !! ### Flags for compounding
 
@@ -264,7 +278,7 @@ Multichar_Symbols !!≈ **@CODE@**
 !! with verbs if the verb is further derived into a noun again:
 
 !! |   Flag | Comment
-!! | --- | --- 
+!! | --- | ---
  @P.NeedNoun.ON@    !!≈ |  @CODE@ | (Dis)allow compounds with verbs unless nominalised
  @D.NeedNoun.ON@    !!≈ |  @CODE@ | (Dis)allow compounds with verbs unless nominalised
  @C.NeedNoun@       !!≈ |  @CODE@ | (Dis)allow compounds with verbs unless nominalised
@@ -275,7 +289,7 @@ Multichar_Symbols !!≈ **@CODE@**
 !! do no harm.
 
 !! |   Flag | Comment
-!! | --- | --- 
+!! | --- | ---
  @P.CmpFrst.FALSE@ !!≈ |  @CODE@ | Require that words tagged as such only appear first
  @D.CmpPref.TRUE@  !!≈ |  @CODE@ | Block such words from entering ENDLEX
  @P.CmpPref.FALSE@ !!≈ |  @CODE@ | Block these words from making further compounds
@@ -314,7 +328,7 @@ Multichar_Symbols !!≈ **@CODE@**
 
 
 !! |   Flag | Comment
-!! | --- | --- 
+!! | --- | ---
  @U.Cap.Obl@        !!≈ |  @CODE@ | Allowing downcasing of derived names: deatnulasj.
  @U.Cap.Opt@        !!≈ |  @CODE@ | Allowing downcasing of derived names: deatnulasj.
 
@@ -342,8 +356,8 @@ Multichar_Symbols !!≈ **@CODE@**
 @P.number.ten@ !!≈ | @CODE@ | Flag used to give arabic numerals in smj different cases ;
 !! ### Flags for preprocessing
 
-@P.Pmatch.Loc@  !!≈ * @CODE@ - 
-@P.Pmatch.Backtrack@  !!≈ * @CODE@ - 
+@P.Pmatch.Loc@  !!≈ * @CODE@ -
+@P.Pmatch.Backtrack@  !!≈ * @CODE@ -
 
 
  @U.CmpHyph.TRUE@
@@ -381,17 +395,17 @@ LEXICON Root
 
 LEXICON AdjectivePrefix
 !! ### LEXICON @LEXNAME@ pointing to:
-kjempe AdjectiveRoot ; !!≈ * @CODE@ - 
-super  AdjectiveRoot ; !!≈ * @CODE@ - 
-       AdjectiveRoot ; !!≈ * @CODE@ - 
+kjempe AdjectiveRoot ; !!≈ * @CODE@ -
+super  AdjectiveRoot ; !!≈ * @CODE@ -
+       AdjectiveRoot ; !!≈ * @CODE@ -
 
-LEXICON Abbreviation 
+LEXICON Abbreviation
 !! ### LEXICON @LEXNAME@ pointing to:
-Abbreviation-nob ; !!≈ * @CODE@ - 
-Abbreviation-smi ; !!≈ * @CODE@ - 
+Abbreviation-nob ; !!≈ * @CODE@ -
+Abbreviation-smi ; !!≈ * @CODE@ -
 
 LEXICON ProperNoun
-!! ### LEXICON @LEXNAME@ pointing to: 
+!! ### LEXICON @LEXNAME@ pointing to:
 ! @U.CmpHyph.TRUE@ ProperNoun-nob-nocomp ; !!≈ * @CODE@ =  Lexicon for NOB short names - always require hyphen
  @U.CmpHyph.TRUE@ ProperNoun-smi-nocomp ; !!≈ * @CODE@ =  Lexicon for short names - always require hyphen
                   ProperNoun-smi        ; !!≈ * @CODE@ =  SMI proper nouns
@@ -405,7 +419,7 @@ LEXICON ProperNoun
 !! This table shows the codes for nominal and verbal inflection. Irregular inflection has separate codes:
 
 !! |   kode | sg.ind. | sg.def | pl.ind. | pl.def.
-!! | --- | --- | --- | --- | --- 
+!! | --- | --- | --- | --- | ---
 !! |  f1  | bru         | brua        | bruer       | bruene
 !! |  f2  | pumpe       | pumpa       | pumper      | pumpene
 !! |  m1  | stol        | stolen      | stoler      | stolene
@@ -420,14 +434,14 @@ LEXICON ProperNoun
 !! |  n3  | kontor      | kontoret    | kontor      | kontora
 !! |      |             |             | kontorer    | kontorene
 !! |      | høve        | høvet       | høve/høver  | høva/høvene
-!! |      |             |           |             | 
+!! |      |             |           |             |
 !! |  a1  | god         | god         | godt        | gode
 !! |  a2  | norsk       | norsk       | norsk       | norske
 !! |  a3  | ekte        | ekte        | ekte        | ekte
 !! |  a4  | oppskjørtet | oppskjørtet | oppskjørtet | oppskjørtede/oppskjørtete
 !! |  a5  | makaber     | makaber     | makabert    | makabre
 !! |      | lunken      | lunken      | lunkent     | lunkne
-!! |      |             |           |             | 
+!! |      |             |           |             |
 !! |  v1  | kaste       | kaster      | kasta       | kasta
 !! |      |             |             | kastet      | kastet
 !! |  v2  | lyse        | lyser       | lyste       | lyst
@@ -441,10 +455,10 @@ LEXICON ProperNoun
 !! ## Clitics
 ! =======
 
-LEXICON K 
+LEXICON K
 !! ### @LEXNAME@ pointing nouns here to get "genitive" -s
- +Clt:%>s ENDLEX ;  !!≈ * **@CODE@** 
-          ENDLEX ;   !!≈ * **@CODE@** 
+ +Clt:%>s ENDLEX ;  !!≈ * **@CODE@**
+          ENDLEX ;   !!≈ * **@CODE@**
 
 LEXICON ENDLEX
 !! # Lexicon @LEXNAME@
